@@ -2,7 +2,9 @@
 There is only one command: **/betterwaypoints**\
 \
 **Aliases available are:**\
-/bwaypoints
+/bwaypoints\
+/betterwp\
+/bwp
 
 ## Sub commands
 ### /betterwaypoints recipe \<paper/book>
